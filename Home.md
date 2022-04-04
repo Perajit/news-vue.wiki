@@ -20,13 +20,14 @@ Each headline preview displays title, description, published date and 2 action b
 Note that editing is only last until the list is reloaded.
 
 ## Search
-User can search for top headlines matching with keyword. The search will be queried on typing keyword (debounced by 1 second).
+User can search for top headlines matching with keyword. The search will be done on typing keyword (debounced by 1 second).
 
 ![](https://raw.githubusercontent.com/Perajit/news-vue/docs/docs/news-vue_xs_home_search.png)
 
 ## Filter
 User filter search result to display only headlines from selected sources.
 If any filter is selected, there will be a green badge the filter button.
+Note that the filter will be reset once the data is reloaded (by changing keyword or settings).
 
 ![](https://raw.githubusercontent.com/Perajit/news-vue/docs/docs/news-vue_xs_filter.png) ![](https://raw.githubusercontent.com/Perajit/news-vue/docs/docs/news-vue_xs_filter_apply.png)
 
